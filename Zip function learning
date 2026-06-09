@@ -1,0 +1,11 @@
+student,subject = map(int,input().split())
+#print("students:",student)
+#print("subject:",subject)
+sub=[]
+for _ in range(subject):
+    val = (list(map(float,input().split())))
+    sub.append(val)
+   # print(sub)
+for sub_mark in zip(*sub):
+    avg = sum(sub_mark) / len(sub_mark)
+    print(f"{avg:2f}")
